@@ -27,4 +27,4 @@ Note: If Use usingging macos pls rewrite the contents to rust to only run on mac
 If you want to help me make this project more metter, you can fork this repo and send me a pull request. Please make sure your code is clean and don't writing spaghetti code because I hate eating spaghetti when debugging.
 
 ## License
-This project is belong to me, you can use it for free but don't stealing it and say you make it. Thank you very much for reading!<img width="976" height="516" alt="image" src="https://github.com/user-attachments/assets/87b3aaad-a1cc-4ad2-8c54-0638d0e01982" />
+This project is belong to me, you can use it for free but don't stealing it and say you make it. Thank you very much for reading!
